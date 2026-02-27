@@ -1,0 +1,1391 @@
+Database connected successfully
+Server running on port 3000
+Scraper endpoint hit
+Data fetched from website <!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="6a97888e-site-verification" content="e36dbc1ec13a8d662d4506076712f421">
+    <link href="files/style1.css" rel="stylesheet" type="text/css">
+    <style>
+        body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #fff; }
+        /* লাল বারটি এখন ক্লিকেবল হবে */
+        .top-red-bar { background-color: #FF0000; text-align: center; padding: 8px 0; font-weight: bold; font-size: 13px; }
+        .top-red-bar a:hover { text-decoration: underline; }
+        
+        .logo-full-bar { 
+            background-color: #97CCFE; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 0 10px;
+            position: relative;
+        }
+
+        .logo-left img { 
+            max-width: 520px; 
+            height: auto; 
+            display: block; 
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-menu li a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px 15px;
+            text-transform: uppercase;
+        }
+        .nav-menu li a:hover { color: #FF0000; }
+
+        .menu-icon {
+            display: none; 
+            font-size: 30px; 
+            cursor: pointer;
+            color: #000;
+            padding: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .logo-left img { max-width: 190px; } 
+            .menu-icon { display: block; } 
+            .nav-menu {
+                display: none; 
+                flex-direction: column;
+                width: 100%;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                background-color: #fff;
+                z-index: 9999;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+            .nav-menu li { border-bottom: 1px solid #eee; }
+            .nav-menu li a { padding: 15px; display: block; }
+        }
+
+        .show-menu { display: flex !important; }
+    </style>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("navMenu");
+            menu.classList.toggle("show-menu");
+        }
+    </script>
+    <script src="https://rockyappliance.com/37/9c/0a/379c0a3909885f146b6ffe2727a4e3a8.js"></script>
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5B801L4YR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5B801L4YR2');
+</script>
+
+    <link rel="icon" type="image/png" href="files/nt.png">
+    </head>
+<body>
+    
+    <div class="top-red-bar">
+        <a href="app.html" style="color: #fff; text-decoration: none; display: block;">
+            DOWNLOAD ANDROID APP - OTP NOT REQUIRED
+        </a>
+    </div>
+
+    <div class="logo-full-bar">
+        <div class="logo-left">
+            <a href="index.php"><img src="files/teer.jpg" alt="Night Teer Logo"></a>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.php">HOME</a></li>
+            <li><a href="blog.php">BLOG</a></li>
+            <li><a href="common_numbers.php">COMMON NUMBER</a></li>
+            <li><a href="previous-result.php">PREVIOUS NUMBER</a></li>
+            <li><a href="dream.php">DREAM</a></li>
+        </ul>
+    </div>	<link rel="shortcut icon" href="files/nt.png" type="image/x-icon">
+<script>
+    document.title = "Night Teer Result Today - Official Shillong Night Teer Results: 26/02/2026";
+    var meta = document.createElement('meta');
+    meta.name = "description";
+    meta.content = "Get the fastest Shillong Night Teer results, today's common numbers, and previous results archive at NightTeer.com. Trusted source for Night Teer updates.";
+    document.getElementsByTagName('head')[0].appendChild(meta);
+</script>
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+<div id="work" class="work" style="background-color:white;">
+    <div class="container" style="background-color:white; text-align: center; padding: 10px;">
+        <h3 style="font-size: 1rem; margin: 0;">26/02/2026</h3>
+        <center>
+            <table class="table" border="1" style="border-collapse: collapse; width: 85%;">
+                <tbody>
+                    <tr style="background-color:#E8E8E8">
+                        <th colspan="2" style="font-weight: normal;">Shillong Night</th>
+                    </tr>
+                    <tr style="background-color:#3FD5BA">
+                        <td align="center">F/R(11:10PM)</td>
+                        <td align="center">S/R(12:10PM)</td>
+                    </tr>
+                    <tr style="background-color:cream;">
+                        <td align="center">79</td>
+                        <td align="center">51</td>
+                    </tr>
+                </tbody>
+            </table>
+        </center>
+    </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .teer-notice { font-family: 'Arial', sans-serif; background: #ffffff; border-left: 6px solid #d32f2f; border-radius: 8px; padding: 25px; max-width: 650px; margin: 20px auto; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: left; }
+        .teer-notice h2 { color: #d32f2f; margin-top: 0; font-size: 22px; text-transform: uppercase; }
+        .teer-notice p { color: #333; line-height: 1.6; font-size: 16px; }
+        .link-section { background: #f4f4f4; padding: 15px; border-radius: 5px; margin: 15px 0; }
+        .link-section a { color: #1a73e8; text-decoration: none; font-weight: bold; display: block; margin-bottom: 8px; }
+        .link-section a:hover { text-decoration: underline; }
+        .personal-result { color: #2e7d32; font-weight: bold; text-decoration: none; border-bottom: 1px dashed #2e7d32; }
+        .scam-alert { font-size: 14px; color: #c62828; font-weight: bold; margin-top: 15px; display: block; }
+    </style>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5B801L4YR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5B801L4YR2');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+</head>
+
+
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+
+<body>
+    
+
+<div style="max-width:900px; margin:24px auto; padding:22px 24px; border-radius:16px; background:linear-gradient(135deg,#f8fbff,#ffffff); border:1px solid #e5e7eb; box-shadow:0 8px 24px rgba(37,99,235,0.08); font-family:'Inter','Segoe UI',Arial,sans-serif; color:#0f172a; line-height:1.8;">
+  <h3 style="margin:0 0 14px; font-size:18px; font-weight:700; color:#1e40af;">Official Shillong Night Teer Result</h3>
+  <p style="margin:0 0 10px;font-size:16px;">
+    For accurate and trustworthy <strong>Shillong Night Teer</strong> results, please visit our official website:
+    <a href="https://nightteer.com" target="_blank" style="color:#2563eb;font-weight:700;text-decoration:none;">nightteer.com</a>
+  </p>
+  <p style="margin:0 0 10px;font-size:16px;">
+    Our authorized platforms include:
+    <a href="https://nightteer.net" target="_blank" style="color:#2563eb;text-decoration:none;">nightteer.net</a>,
+    <a href="https://teernight.com" target="_blank" style="color:#2563eb;text-decoration:none;">teernight.com</a> and
+    <a href="https://www.nightteerapp.com" target="_blank" style="color:#2563eb;text-decoration:none;">nightteerapp.com</a>.
+  </p>
+  <p style="margin:0;font-size:16px;">
+    For <strong>Shillong Teer Day Results</strong>, please check
+    <a href="https://shillongteergrounds.com" target="_blank" style="color:#2563eb;font-weight:600;text-decoration:none;">shillongteergrounds.com</a>
+  </p>
+  <div style="margin-top:16px; padding:12px 14px; background:#fff7ed; border-radius:10px; border-left:4px solid #f59e0b; font-size:14.5px; color:#7c2d12;">
+    <strong>Notice:</strong> Please avoid fake or unauthorized websites and always follow our official portals to stay safe from fraud.
+  </div>
+</div>
+
+
+<div style="margin: 25px auto; max-width: 500px; padding: 15px;">
+    <div style="background: linear-gradient(145deg, #ffffff, #f0f0f0); border: 2px dashed #3FD5BA; border-radius: 15px; padding: 20px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+        
+        <span style="background: #FF0000; color: #fff; padding: 3px 10px; border-radius: 50px; font-size: 11px; font-weight: bold; position: absolute; top: 10px; right: 10px; animation: pulse 1.5s infinite;">NEW WINNERS</span>
+
+        <h4 style="margin: 0 0 10px; color: #333; font-family: Arial; font-size: 18px;">Today's Lucky Winners List</h4>
+        <p style="margin: 0 0 20px; color: #666; font-size: 14px;">Check if your number is in the official winners list for today!</p>
+
+        <a href="https://rockyappliance.com/bvuiuh32by?key=e05fcb3fddb072e87042a75cab8d1f56" 
+           target="_blank" 
+           style="display: inline-block; background: #3FD5BA; color: #000; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 17px; border: 2px solid #000; box-shadow: 0 5px 0 #000; transition: 0.2s; text-transform: uppercase;">
+           🎯 Check Winners Now
+        </a>
+
+        <div style="margin-top: 15px; font-size: 12px; color: #888;">
+            <i class="fa fa-users"></i> 1,420 people checked in the last hour
+        </div>
+    </div>
+</div>
+
+<style>
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+}
+/* বাটন ক্লিক করলে নিচের দিকে নামার ইফেক্ট */
+a:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #000 !important;
+}
+</style>
+
+    <div class="container" style="background: #ffffff; border: 0px solid #000; margin: 20px auto; padding: 15px; max-width: 95%;">
+        <h2 style="margin-top: 0; font-size: 20px; text-align: left;">
+            <a href="single-blog.php?id=29" style="text-decoration: none; color: #d9534f;">Nighttteer (Nighttteer.com): Your Ultimate Destination for Fast and Accurate Live Results</a>
+        </h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                            <div style="flex: 1; min-width: 200px;">
+                    <img src="uploads/1771973457_Now Open!.png" style="width: 100%; border: 1px solid #000; display: block;" alt="Post Image">
+                </div>
+                        <div style="flex: 2; min-width: 250px;">
+                <p style="font-size: 14px; line-height: 1.6; color: #333; text-align: justify;">
+                    In the fast-paced world of online gaming and result tracking, timing is everything. Whether you are looking for today’s lucky numbers or analyzing historical data to refine your strategy, having a reliable platform is essential. Nighttteer.com has emerged as a premier portal dedicated to providing...
+                </p>
+                <a href="single-blog.php?id=29" style="font-weight: bold; color: #3FD5BA; text-decoration: underline;">Read More</a>
+            </div>
+        </div>
+    </div>
+
+<div id="work1" class="container" style="background-color:white; margin-top: 15px;">
+    <style>
+        .image-row { display: table; width: 100%; table-layout: fixed; margin-bottom: 5px; }
+        .image-col { display: table-cell; padding: 2px; }
+        .image-col img { width: 100%; height: auto; display: block; border: 1px solid #ccc; }
+    </style>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="common_numbers.php"><img src="files/teer-common-numbers.jpg"></a></div>
+        <div class="image-col"><a href="blog.php"><img src="files/teercounterSocial.jpg"></a></div>
+        <div class="image-col"><a href="dream.php"><img src="files/teer-dream-numbers.jpg"></a></div>
+    </div>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="analytics.php"><img src="files/analytics.png"></a></div>
+        <div class="image-col"><a href="targetgame.php"><img src="files/targetgame.jpg"></a></div>
+        <div class="image-col"><a href="previous-result.php"><img src="files/teer-previous-numbers.jpg"></a></div>
+    </div>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="calander.php"><img src="files/TeerCalendar.jpg"></a></div>
+        <div class="image-col"><a href="ReputedCounter.php"><img src="files/ReputedCounter.jpg"></a></div>
+        <div class="image-col"><a href="app.html"><img src="files/OnlineShopping.jpg"></a></div>
+    </div>
+</div>
+
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+
+<div class="container" style="background: #f1f1f1; padding: 15px; margin-top: 10px; border-top: 1px solid #ccc;">
+    <h3 style="text-align: center; margin-bottom: 30px; font-size: 25px;">Latest Teer Blog</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=28" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1771608801_8c20f2a3-553f-4d4b-9eda-ca40c6c8b861.jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Shillong Night Teer Results: How to Get Real-Time Updates from NightTTeer.com</h4>
+                </a>
+            </div>
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=27" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1770902922_unnamed (7).jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Official Shillong Night Teer Results: The Truth About the 9:30 PM Slot</h4>
+                </a>
+            </div>
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=26" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1770577001_shillong.jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Shillong Night Teer: Strategic Analysis of Recent Winning Patterns</h4>
+                </a>
+            </div>
+            </div>
+</div>
+
+<div style="background-color:#D3D3D3; padding: 15px; text-align: center; margin-top: 20px;">
+    <a href="app.html" style="color: black; font-weight: bold;">Download TeerCounter Android App</a>
+</div>
+
+<style>
+    .footer-container {
+        background-color: #97CCFE; /* আপনার লোগো বারের সাথে মিল রেখে স্কাই ব্লু */
+        padding: 20px 15px;
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid #7eb8ef;
+        font-family: Arial, sans-serif;
+    }
+
+    .footer-links {
+        flex: 1;
+        min-width: 250px;
+    }
+
+    .footer-links a {
+        text-decoration: none;
+        color: #003366; /* গাঢ় নীল টেক্সট */
+        font-size: 13px;
+        font-weight: bold;
+        display: inline-block;
+        margin: 5px 0;
+    }
+
+    .footer-links a:hover {
+        color: #FF0000; /* হোভার করলে লাল হবে */
+    }
+
+    .footer-copy {
+        flex: 1;
+        text-align: right;
+        font-size: 13px;
+        color: #333;
+        min-width: 250px;
+    }
+
+    /* মোবাইলের জন্য স্টাইল */
+    @media (max-width: 600px) {
+        .footer-container {
+            flex-direction: column;
+            text-align: center;
+        }
+        .footer-copy {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .footer-links {
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="footer-container">
+    <div class="footer-links">
+        <a href="index.php">Home</a> | 
+        <a href="tnc.php">Terms and Conditions</a> | 
+        <a href="about.php">About Us</a> | 
+        <a href="blog.php">Blog</a> | 
+        <a href="policy.php">Privacy Policy</a> | 
+        <a href="contact.php">Contact Us</a>
+    </div>
+
+    <div class="footer-copy">
+        Copyright © : All site reserved 2016-2026 <br>
+        <strong>Night Teer</strong>
+    </div>
+</div>
+
+<script src="https://rockyappliance.com/79/25/a9/7925a975d13f148e90b123f988987c41.js"></script>
+
+</body>
+</html>
+Scraper endpoint hit
+Data fetched from website <!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="6a97888e-site-verification" content="e36dbc1ec13a8d662d4506076712f421">
+    <link href="files/style1.css" rel="stylesheet" type="text/css">
+    <style>
+        body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #fff; }
+        /* লাল বারটি এখন ক্লিকেবল হবে */
+        .top-red-bar { background-color: #FF0000; text-align: center; padding: 8px 0; font-weight: bold; font-size: 13px; }
+        .top-red-bar a:hover { text-decoration: underline; }
+        
+        .logo-full-bar { 
+            background-color: #97CCFE; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 0 10px;
+            position: relative;
+        }
+
+        .logo-left img { 
+            max-width: 520px; 
+            height: auto; 
+            display: block; 
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-menu li a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px 15px;
+            text-transform: uppercase;
+        }
+        .nav-menu li a:hover { color: #FF0000; }
+
+        .menu-icon {
+            display: none; 
+            font-size: 30px; 
+            cursor: pointer;
+            color: #000;
+            padding: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .logo-left img { max-width: 190px; } 
+            .menu-icon { display: block; } 
+            .nav-menu {
+                display: none; 
+                flex-direction: column;
+                width: 100%;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                background-color: #fff;
+                z-index: 9999;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+            .nav-menu li { border-bottom: 1px solid #eee; }
+            .nav-menu li a { padding: 15px; display: block; }
+        }
+
+        .show-menu { display: flex !important; }
+    </style>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("navMenu");
+            menu.classList.toggle("show-menu");
+        }
+    </script>
+    <script src="https://rockyappliance.com/37/9c/0a/379c0a3909885f146b6ffe2727a4e3a8.js"></script>
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5B801L4YR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5B801L4YR2');
+</script>
+
+    <link rel="icon" type="image/png" href="files/nt.png">
+    </head>
+<body>
+    
+    <div class="top-red-bar">
+        <a href="app.html" style="color: #fff; text-decoration: none; display: block;">
+            DOWNLOAD ANDROID APP - OTP NOT REQUIRED
+        </a>
+    </div>
+
+    <div class="logo-full-bar">
+        <div class="logo-left">
+            <a href="index.php"><img src="files/teer.jpg" alt="Night Teer Logo"></a>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.php">HOME</a></li>
+            <li><a href="blog.php">BLOG</a></li>
+            <li><a href="common_numbers.php">COMMON NUMBER</a></li>
+            <li><a href="previous-result.php">PREVIOUS NUMBER</a></li>
+            <li><a href="dream.php">DREAM</a></li>
+        </ul>
+    </div>	<link rel="shortcut icon" href="files/nt.png" type="image/x-icon">
+<script>
+    document.title = "Night Teer Result Today - Official Shillong Night Teer Results: 26/02/2026";
+    var meta = document.createElement('meta');
+    meta.name = "description";
+    meta.content = "Get the fastest Shillong Night Teer results, today's common numbers, and previous results archive at NightTeer.com. Trusted source for Night Teer updates.";
+    document.getElementsByTagName('head')[0].appendChild(meta);
+</script>
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+<div id="work" class="work" style="background-color:white;">
+    <div class="container" style="background-color:white; text-align: center; padding: 10px;">
+        <h3 style="font-size: 1rem; margin: 0;">26/02/2026</h3>
+        <center>
+            <table class="table" border="1" style="border-collapse: collapse; width: 85%;">
+                <tbody>
+                    <tr style="background-color:#E8E8E8">
+                        <th colspan="2" style="font-weight: normal;">Shillong Night</th>
+                    </tr>
+                    <tr style="background-color:#3FD5BA">
+                        <td align="center">F/R(11:10PM)</td>
+                        <td align="center">S/R(12:10PM)</td>
+                    </tr>
+                    <tr style="background-color:cream;">
+                        <td align="center">79</td>
+                        <td align="center">51</td>
+                    </tr>
+                </tbody>
+            </table>
+        </center>
+    </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .teer-notice { font-family: 'Arial', sans-serif; background: #ffffff; border-left: 6px solid #d32f2f; border-radius: 8px; padding: 25px; max-width: 650px; margin: 20px auto; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: left; }
+        .teer-notice h2 { color: #d32f2f; margin-top: 0; font-size: 22px; text-transform: uppercase; }
+        .teer-notice p { color: #333; line-height: 1.6; font-size: 16px; }
+        .link-section { background: #f4f4f4; padding: 15px; border-radius: 5px; margin: 15px 0; }
+        .link-section a { color: #1a73e8; text-decoration: none; font-weight: bold; display: block; margin-bottom: 8px; }
+        .link-section a:hover { text-decoration: underline; }
+        .personal-result { color: #2e7d32; font-weight: bold; text-decoration: none; border-bottom: 1px dashed #2e7d32; }
+        .scam-alert { font-size: 14px; color: #c62828; font-weight: bold; margin-top: 15px; display: block; }
+    </style>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5B801L4YR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5B801L4YR2');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+</head>
+
+
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+
+<body>
+    
+
+<div style="max-width:900px; margin:24px auto; padding:22px 24px; border-radius:16px; background:linear-gradient(135deg,#f8fbff,#ffffff); border:1px solid #e5e7eb; box-shadow:0 8px 24px rgba(37,99,235,0.08); font-family:'Inter','Segoe UI',Arial,sans-serif; color:#0f172a; line-height:1.8;">
+  <h3 style="margin:0 0 14px; font-size:18px; font-weight:700; color:#1e40af;">Official Shillong Night Teer Result</h3>
+  <p style="margin:0 0 10px;font-size:16px;">
+    For accurate and trustworthy <strong>Shillong Night Teer</strong> results, please visit our official website:
+    <a href="https://nightteer.com" target="_blank" style="color:#2563eb;font-weight:700;text-decoration:none;">nightteer.com</a>
+  </p>
+  <p style="margin:0 0 10px;font-size:16px;">
+    Our authorized platforms include:
+    <a href="https://nightteer.net" target="_blank" style="color:#2563eb;text-decoration:none;">nightteer.net</a>,
+    <a href="https://teernight.com" target="_blank" style="color:#2563eb;text-decoration:none;">teernight.com</a> and
+    <a href="https://www.nightteerapp.com" target="_blank" style="color:#2563eb;text-decoration:none;">nightteerapp.com</a>.
+  </p>
+  <p style="margin:0;font-size:16px;">
+    For <strong>Shillong Teer Day Results</strong>, please check
+    <a href="https://shillongteergrounds.com" target="_blank" style="color:#2563eb;font-weight:600;text-decoration:none;">shillongteergrounds.com</a>
+  </p>
+  <div style="margin-top:16px; padding:12px 14px; background:#fff7ed; border-radius:10px; border-left:4px solid #f59e0b; font-size:14.5px; color:#7c2d12;">
+    <strong>Notice:</strong> Please avoid fake or unauthorized websites and always follow our official portals to stay safe from fraud.
+  </div>
+</div>
+
+
+<div style="margin: 25px auto; max-width: 500px; padding: 15px;">
+    <div style="background: linear-gradient(145deg, #ffffff, #f0f0f0); border: 2px dashed #3FD5BA; border-radius: 15px; padding: 20px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+        
+        <span style="background: #FF0000; color: #fff; padding: 3px 10px; border-radius: 50px; font-size: 11px; font-weight: bold; position: absolute; top: 10px; right: 10px; animation: pulse 1.5s infinite;">NEW WINNERS</span>
+
+        <h4 style="margin: 0 0 10px; color: #333; font-family: Arial; font-size: 18px;">Today's Lucky Winners List</h4>
+        <p style="margin: 0 0 20px; color: #666; font-size: 14px;">Check if your number is in the official winners list for today!</p>
+
+        <a href="https://rockyappliance.com/bvuiuh32by?key=e05fcb3fddb072e87042a75cab8d1f56" 
+           target="_blank" 
+           style="display: inline-block; background: #3FD5BA; color: #000; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 17px; border: 2px solid #000; box-shadow: 0 5px 0 #000; transition: 0.2s; text-transform: uppercase;">
+           🎯 Check Winners Now
+        </a>
+
+        <div style="margin-top: 15px; font-size: 12px; color: #888;">
+            <i class="fa fa-users"></i> 1,420 people checked in the last hour
+        </div>
+    </div>
+</div>
+
+<style>
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+}
+/* বাটন ক্লিক করলে নিচের দিকে নামার ইফেক্ট */
+a:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #000 !important;
+}
+</style>
+
+    <div class="container" style="background: #ffffff; border: 0px solid #000; margin: 20px auto; padding: 15px; max-width: 95%;">
+        <h2 style="margin-top: 0; font-size: 20px; text-align: left;">
+            <a href="single-blog.php?id=29" style="text-decoration: none; color: #d9534f;">Nighttteer (Nighttteer.com): Your Ultimate Destination for Fast and Accurate Live Results</a>
+        </h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                            <div style="flex: 1; min-width: 200px;">
+                    <img src="uploads/1771973457_Now Open!.png" style="width: 100%; border: 1px solid #000; display: block;" alt="Post Image">
+                </div>
+                        <div style="flex: 2; min-width: 250px;">
+                <p style="font-size: 14px; line-height: 1.6; color: #333; text-align: justify;">
+                    In the fast-paced world of online gaming and result tracking, timing is everything. Whether you are looking for today’s lucky numbers or analyzing historical data to refine your strategy, having a reliable platform is essential. Nighttteer.com has emerged as a premier portal dedicated to providing...
+                </p>
+                <a href="single-blog.php?id=29" style="font-weight: bold; color: #3FD5BA; text-decoration: underline;">Read More</a>
+            </div>
+        </div>
+    </div>
+
+<div id="work1" class="container" style="background-color:white; margin-top: 15px;">
+    <style>
+        .image-row { display: table; width: 100%; table-layout: fixed; margin-bottom: 5px; }
+        .image-col { display: table-cell; padding: 2px; }
+        .image-col img { width: 100%; height: auto; display: block; border: 1px solid #ccc; }
+    </style>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="common_numbers.php"><img src="files/teer-common-numbers.jpg"></a></div>
+        <div class="image-col"><a href="blog.php"><img src="files/teercounterSocial.jpg"></a></div>
+        <div class="image-col"><a href="dream.php"><img src="files/teer-dream-numbers.jpg"></a></div>
+    </div>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="analytics.php"><img src="files/analytics.png"></a></div>
+        <div class="image-col"><a href="targetgame.php"><img src="files/targetgame.jpg"></a></div>
+        <div class="image-col"><a href="previous-result.php"><img src="files/teer-previous-numbers.jpg"></a></div>
+    </div>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="calander.php"><img src="files/TeerCalendar.jpg"></a></div>
+        <div class="image-col"><a href="ReputedCounter.php"><img src="files/ReputedCounter.jpg"></a></div>
+        <div class="image-col"><a href="app.html"><img src="files/OnlineShopping.jpg"></a></div>
+    </div>
+</div>
+
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+
+<div class="container" style="background: #f1f1f1; padding: 15px; margin-top: 10px; border-top: 1px solid #ccc;">
+    <h3 style="text-align: center; margin-bottom: 30px; font-size: 25px;">Latest Teer Blog</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=28" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1771608801_8c20f2a3-553f-4d4b-9eda-ca40c6c8b861.jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Shillong Night Teer Results: How to Get Real-Time Updates from NightTTeer.com</h4>
+                </a>
+            </div>
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=27" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1770902922_unnamed (7).jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Official Shillong Night Teer Results: The Truth About the 9:30 PM Slot</h4>
+                </a>
+            </div>
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=26" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1770577001_shillong.jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Shillong Night Teer: Strategic Analysis of Recent Winning Patterns</h4>
+                </a>
+            </div>
+            </div>
+</div>
+
+<div style="background-color:#D3D3D3; padding: 15px; text-align: center; margin-top: 20px;">
+    <a href="app.html" style="color: black; font-weight: bold;">Download TeerCounter Android App</a>
+</div>
+
+<style>
+    .footer-container {
+        background-color: #97CCFE; /* আপনার লোগো বারের সাথে মিল রেখে স্কাই ব্লু */
+        padding: 20px 15px;
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid #7eb8ef;
+        font-family: Arial, sans-serif;
+    }
+
+    .footer-links {
+        flex: 1;
+        min-width: 250px;
+    }
+
+    .footer-links a {
+        text-decoration: none;
+        color: #003366; /* গাঢ় নীল টেক্সট */
+        font-size: 13px;
+        font-weight: bold;
+        display: inline-block;
+        margin: 5px 0;
+    }
+
+    .footer-links a:hover {
+        color: #FF0000; /* হোভার করলে লাল হবে */
+    }
+
+    .footer-copy {
+        flex: 1;
+        text-align: right;
+        font-size: 13px;
+        color: #333;
+        min-width: 250px;
+    }
+
+    /* মোবাইলের জন্য স্টাইল */
+    @media (max-width: 600px) {
+        .footer-container {
+            flex-direction: column;
+            text-align: center;
+        }
+        .footer-copy {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .footer-links {
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="footer-container">
+    <div class="footer-links">
+        <a href="index.php">Home</a> | 
+        <a href="tnc.php">Terms and Conditions</a> | 
+        <a href="about.php">About Us</a> | 
+        <a href="blog.php">Blog</a> | 
+        <a href="policy.php">Privacy Policy</a> | 
+        <a href="contact.php">Contact Us</a>
+    </div>
+
+    <div class="footer-copy">
+        Copyright © : All site reserved 2016-2026 <br>
+        <strong>Night Teer</strong>
+    </div>
+</div>
+
+<script src="https://rockyappliance.com/79/25/a9/7925a975d13f148e90b123f988987c41.js"></script>
+
+</body>
+</html>
+Scraper endpoint hit
+Data fetched from website <!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="6a97888e-site-verification" content="e36dbc1ec13a8d662d4506076712f421">
+    <link href="files/style1.css" rel="stylesheet" type="text/css">
+    <style>
+        body { margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #fff; }
+        /* লাল বারটি এখন ক্লিকেবল হবে */
+        .top-red-bar { background-color: #FF0000; text-align: center; padding: 8px 0; font-weight: bold; font-size: 13px; }
+        .top-red-bar a:hover { text-decoration: underline; }
+        
+        .logo-full-bar { 
+            background-color: #97CCFE; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            padding: 0 10px;
+            position: relative;
+        }
+
+        .logo-left img { 
+            max-width: 520px; 
+            height: auto; 
+            display: block; 
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-menu li a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px 15px;
+            text-transform: uppercase;
+        }
+        .nav-menu li a:hover { color: #FF0000; }
+
+        .menu-icon {
+            display: none; 
+            font-size: 30px; 
+            cursor: pointer;
+            color: #000;
+            padding: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .logo-left img { max-width: 190px; } 
+            .menu-icon { display: block; } 
+            .nav-menu {
+                display: none; 
+                flex-direction: column;
+                width: 100%;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                background-color: #fff;
+                z-index: 9999;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+            .nav-menu li { border-bottom: 1px solid #eee; }
+            .nav-menu li a { padding: 15px; display: block; }
+        }
+
+        .show-menu { display: flex !important; }
+    </style>
+    <script>
+        function toggleMenu() {
+            var menu = document.getElementById("navMenu");
+            menu.classList.toggle("show-menu");
+        }
+    </script>
+    <script src="https://rockyappliance.com/37/9c/0a/379c0a3909885f146b6ffe2727a4e3a8.js"></script>
+    
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5B801L4YR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5B801L4YR2');
+</script>
+
+    <link rel="icon" type="image/png" href="files/nt.png">
+    </head>
+<body>
+    
+    <div class="top-red-bar">
+        <a href="app.html" style="color: #fff; text-decoration: none; display: block;">
+            DOWNLOAD ANDROID APP - OTP NOT REQUIRED
+        </a>
+    </div>
+
+    <div class="logo-full-bar">
+        <div class="logo-left">
+            <a href="index.php"><img src="files/teer.jpg" alt="Night Teer Logo"></a>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.php">HOME</a></li>
+            <li><a href="blog.php">BLOG</a></li>
+            <li><a href="common_numbers.php">COMMON NUMBER</a></li>
+            <li><a href="previous-result.php">PREVIOUS NUMBER</a></li>
+            <li><a href="dream.php">DREAM</a></li>
+        </ul>
+    </div>	<link rel="shortcut icon" href="files/nt.png" type="image/x-icon">
+<script>
+    document.title = "Night Teer Result Today - Official Shillong Night Teer Results: 26/02/2026";
+    var meta = document.createElement('meta');
+    meta.name = "description";
+    meta.content = "Get the fastest Shillong Night Teer results, today's common numbers, and previous results archive at NightTeer.com. Trusted source for Night Teer updates.";
+    document.getElementsByTagName('head')[0].appendChild(meta);
+</script>
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+<div id="work" class="work" style="background-color:white;">
+    <div class="container" style="background-color:white; text-align: center; padding: 10px;">
+        <h3 style="font-size: 1rem; margin: 0;">26/02/2026</h3>
+        <center>
+            <table class="table" border="1" style="border-collapse: collapse; width: 85%;">
+                <tbody>
+                    <tr style="background-color:#E8E8E8">
+                        <th colspan="2" style="font-weight: normal;">Shillong Night</th>
+                    </tr>
+                    <tr style="background-color:#3FD5BA">
+                        <td align="center">F/R(11:10PM)</td>
+                        <td align="center">S/R(12:10PM)</td>
+                    </tr>
+                    <tr style="background-color:cream;">
+                        <td align="center">79</td>
+                        <td align="center">51</td>
+                    </tr>
+                </tbody>
+            </table>
+        </center>
+    </div>
+</div>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .teer-notice { font-family: 'Arial', sans-serif; background: #ffffff; border-left: 6px solid #d32f2f; border-radius: 8px; padding: 25px; max-width: 650px; margin: 20px auto; box-shadow: 0 10px 25px rgba(0,0,0,0.1); text-align: left; }
+        .teer-notice h2 { color: #d32f2f; margin-top: 0; font-size: 22px; text-transform: uppercase; }
+        .teer-notice p { color: #333; line-height: 1.6; font-size: 16px; }
+        .link-section { background: #f4f4f4; padding: 15px; border-radius: 5px; margin: 15px 0; }
+        .link-section a { color: #1a73e8; text-decoration: none; font-weight: bold; display: block; margin-bottom: 8px; }
+        .link-section a:hover { text-decoration: underline; }
+        .personal-result { color: #2e7d32; font-weight: bold; text-decoration: none; border-bottom: 1px dashed #2e7d32; }
+        .scam-alert { font-size: 14px; color: #c62828; font-weight: bold; margin-top: 15px; display: block; }
+    </style>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-5B801L4YR2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-5B801L4YR2');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+</head>
+
+
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+
+<body>
+    
+
+<div style="max-width:900px; margin:24px auto; padding:22px 24px; border-radius:16px; background:linear-gradient(135deg,#f8fbff,#ffffff); border:1px solid #e5e7eb; box-shadow:0 8px 24px rgba(37,99,235,0.08); font-family:'Inter','Segoe UI',Arial,sans-serif; color:#0f172a; line-height:1.8;">
+  <h3 style="margin:0 0 14px; font-size:18px; font-weight:700; color:#1e40af;">Official Shillong Night Teer Result</h3>
+  <p style="margin:0 0 10px;font-size:16px;">
+    For accurate and trustworthy <strong>Shillong Night Teer</strong> results, please visit our official website:
+    <a href="https://nightteer.com" target="_blank" style="color:#2563eb;font-weight:700;text-decoration:none;">nightteer.com</a>
+  </p>
+  <p style="margin:0 0 10px;font-size:16px;">
+    Our authorized platforms include:
+    <a href="https://nightteer.net" target="_blank" style="color:#2563eb;text-decoration:none;">nightteer.net</a>,
+    <a href="https://teernight.com" target="_blank" style="color:#2563eb;text-decoration:none;">teernight.com</a> and
+    <a href="https://www.nightteerapp.com" target="_blank" style="color:#2563eb;text-decoration:none;">nightteerapp.com</a>.
+  </p>
+  <p style="margin:0;font-size:16px;">
+    For <strong>Shillong Teer Day Results</strong>, please check
+    <a href="https://shillongteergrounds.com" target="_blank" style="color:#2563eb;font-weight:600;text-decoration:none;">shillongteergrounds.com</a>
+  </p>
+  <div style="margin-top:16px; padding:12px 14px; background:#fff7ed; border-radius:10px; border-left:4px solid #f59e0b; font-size:14.5px; color:#7c2d12;">
+    <strong>Notice:</strong> Please avoid fake or unauthorized websites and always follow our official portals to stay safe from fraud.
+  </div>
+</div>
+
+
+<div style="margin: 25px auto; max-width: 500px; padding: 15px;">
+    <div style="background: linear-gradient(145deg, #ffffff, #f0f0f0); border: 2px dashed #3FD5BA; border-radius: 15px; padding: 20px; text-align: center; box-shadow: 0 10px 20px rgba(0,0,0,0.05); position: relative; overflow: hidden;">
+        
+        <span style="background: #FF0000; color: #fff; padding: 3px 10px; border-radius: 50px; font-size: 11px; font-weight: bold; position: absolute; top: 10px; right: 10px; animation: pulse 1.5s infinite;">NEW WINNERS</span>
+
+        <h4 style="margin: 0 0 10px; color: #333; font-family: Arial; font-size: 18px;">Today's Lucky Winners List</h4>
+        <p style="margin: 0 0 20px; color: #666; font-size: 14px;">Check if your number is in the official winners list for today!</p>
+
+        <a href="https://rockyappliance.com/bvuiuh32by?key=e05fcb3fddb072e87042a75cab8d1f56" 
+           target="_blank" 
+           style="display: inline-block; background: #3FD5BA; color: #000; padding: 15px 35px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 17px; border: 2px solid #000; box-shadow: 0 5px 0 #000; transition: 0.2s; text-transform: uppercase;">
+           🎯 Check Winners Now
+        </a>
+
+        <div style="margin-top: 15px; font-size: 12px; color: #888;">
+            <i class="fa fa-users"></i> 1,420 people checked in the last hour
+        </div>
+    </div>
+</div>
+
+<style>
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.1); opacity: 0.8; }
+    100% { transform: scale(1); opacity: 1; }
+}
+/* বাটন ক্লিক করলে নিচের দিকে নামার ইফেক্ট */
+a:active {
+    transform: translateY(4px);
+    box-shadow: 0 1px 0 #000 !important;
+}
+</style>
+
+    <div class="container" style="background: #ffffff; border: 0px solid #000; margin: 20px auto; padding: 15px; max-width: 95%;">
+        <h2 style="margin-top: 0; font-size: 20px; text-align: left;">
+            <a href="single-blog.php?id=29" style="text-decoration: none; color: #d9534f;">Nighttteer (Nighttteer.com): Your Ultimate Destination for Fast and Accurate Live Results</a>
+        </h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 15px;">
+                            <div style="flex: 1; min-width: 200px;">
+                    <img src="uploads/1771973457_Now Open!.png" style="width: 100%; border: 1px solid #000; display: block;" alt="Post Image">
+                </div>
+                        <div style="flex: 2; min-width: 250px;">
+                <p style="font-size: 14px; line-height: 1.6; color: #333; text-align: justify;">
+                    In the fast-paced world of online gaming and result tracking, timing is everything. Whether you are looking for today’s lucky numbers or analyzing historical data to refine your strategy, having a reliable platform is essential. Nighttteer.com has emerged as a premier portal dedicated to providing...
+                </p>
+                <a href="single-blog.php?id=29" style="font-weight: bold; color: #3FD5BA; text-decoration: underline;">Read More</a>
+            </div>
+        </div>
+    </div>
+
+<div id="work1" class="container" style="background-color:white; margin-top: 15px;">
+    <style>
+        .image-row { display: table; width: 100%; table-layout: fixed; margin-bottom: 5px; }
+        .image-col { display: table-cell; padding: 2px; }
+        .image-col img { width: 100%; height: auto; display: block; border: 1px solid #ccc; }
+    </style>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="common_numbers.php"><img src="files/teer-common-numbers.jpg"></a></div>
+        <div class="image-col"><a href="blog.php"><img src="files/teercounterSocial.jpg"></a></div>
+        <div class="image-col"><a href="dream.php"><img src="files/teer-dream-numbers.jpg"></a></div>
+    </div>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="analytics.php"><img src="files/analytics.png"></a></div>
+        <div class="image-col"><a href="targetgame.php"><img src="files/targetgame.jpg"></a></div>
+        <div class="image-col"><a href="previous-result.php"><img src="files/teer-previous-numbers.jpg"></a></div>
+    </div>
+    <center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+    <div class="image-row">
+        <div class="image-col"><a href="calander.php"><img src="files/TeerCalendar.jpg"></a></div>
+        <div class="image-col"><a href="ReputedCounter.php"><img src="files/ReputedCounter.jpg"></a></div>
+        <div class="image-col"><a href="app.html"><img src="files/OnlineShopping.jpg"></a></div>
+    </div>
+</div>
+
+<center>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4977673542477035"
+     crossorigin="anonymous"></script>
+<!-- new ads feb26 -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-4977673542477035"
+     data-ad-slot="4255590419"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</center>
+
+<div class="container" style="background: #f1f1f1; padding: 15px; margin-top: 10px; border-top: 1px solid #ccc;">
+    <h3 style="text-align: center; margin-bottom: 30px; font-size: 25px;">Latest Teer Blog</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=28" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1771608801_8c20f2a3-553f-4d4b-9eda-ca40c6c8b861.jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Shillong Night Teer Results: How to Get Real-Time Updates from NightTTeer.com</h4>
+                </a>
+            </div>
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=27" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1770902922_unnamed (7).jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Official Shillong Night Teer Results: The Truth About the 9:30 PM Slot</h4>
+                </a>
+            </div>
+                    <div style="flex: 1; min-width: 250px; background: #fff; border: 1px solid #ccc; padding: 10px; border-radius: 4px;">
+                <a href="single-blog.php?id=26" style="text-decoration: none; color: inherit;">
+                                            <img src="uploads/1770577001_shillong.jpg" style="width: 100%; height: 120px; object-fit: cover; margin-bottom: 8px;">
+                                        <h4 style="margin: 0; color: #d9534f; font-size: 14px;">Shillong Night Teer: Strategic Analysis of Recent Winning Patterns</h4>
+                </a>
+            </div>
+            </div>
+</div>
+
+<div style="background-color:#D3D3D3; padding: 15px; text-align: center; margin-top: 20px;">
+    <a href="app.html" style="color: black; font-weight: bold;">Download TeerCounter Android App</a>
+</div>
+
+<style>
+    .footer-container {
+        background-color: #97CCFE; /* আপনার লোগো বারের সাথে মিল রেখে স্কাই ব্লু */
+        padding: 20px 15px;
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid #7eb8ef;
+        font-family: Arial, sans-serif;
+    }
+
+    .footer-links {
+        flex: 1;
+        min-width: 250px;
+    }
+
+    .footer-links a {
+        text-decoration: none;
+        color: #003366; /* গাঢ় নীল টেক্সট */
+        font-size: 13px;
+        font-weight: bold;
+        display: inline-block;
+        margin: 5px 0;
+    }
+
+    .footer-links a:hover {
+        color: #FF0000; /* হোভার করলে লাল হবে */
+    }
+
+    .footer-copy {
+        flex: 1;
+        text-align: right;
+        font-size: 13px;
+        color: #333;
+        min-width: 250px;
+    }
+
+    /* মোবাইলের জন্য স্টাইল */
+    @media (max-width: 600px) {
+        .footer-container {
+            flex-direction: column;
+            text-align: center;
+        }
+        .footer-copy {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .footer-links {
+            text-align: center;
+        }
+    }
+</style>
+
+<div class="footer-container">
+    <div class="footer-links">
+        <a href="index.php">Home</a> | 
+        <a href="tnc.php">Terms and Conditions</a> | 
+        <a href="about.php">About Us</a> | 
+        <a href="blog.php">Blog</a> | 
+        <a href="policy.php">Privacy Policy</a> | 
+        <a href="contact.php">Contact Us</a>
+    </div>
+
+    <div class="footer-copy">
+        Copyright © : All site reserved 2016-2026 <br>
+        <strong>Night Teer</strong>
+    </div>
+</div>
+
+<script src="https://rockyappliance.com/79/25/a9/7925a975d13f148e90b123f988987c41.js"></script>
+
+</body>
+</html>

@@ -1,6 +1,7 @@
 import express from 'express';
 import { Request, Response } from 'express';
 import { UserRoutes } from './src/modules/user/user.router';
+import { ScraperRoutes } from './src/modules/scraper/scraper.router';
 const app = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -10,6 +11,7 @@ app.get('/', (req: Request, res: Response) => {
   res.send('Hello World!');
 });
 app.use('/api/v1/user', UserRoutes);
+app.use('/api/v1/scraper', ScraperRoutes);
 
 import AppError from './src/errors/AppError';
 // 404 handler for unknown routes
